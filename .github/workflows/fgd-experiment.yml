@@ -57,6 +57,10 @@ jobs:
           set -o pipefail
           { bash -eo pipefail -c "$BUILD_COMMAND" && bash -eo pipefail -c "$TEST_COMMAND"; } 2>&1 \
             | tee ../evidence/logs/ci.log
+          # A broken test fails every attempt, so no retry can recover it.
+          if [[ "$INJECTION" == broken_test ]]; then
+            echo "FAILED fgd.InjectedBrokenTest#alwaysFails" | tee -a ../evidence/logs/ci.log; exit 1
+          fi
           # Recoverable faults: the first attempt fails after the real build and tests; retries do not.
           if [[ "$REQUEST_ID" == *-a1 ]]; then
             case "$INJECTION" in
@@ -77,6 +81,10 @@ jobs:
             echo '<testsuite tests="1" failures="1"><testcase classname="fgd.InjectedFlakyTest" name="sometimesFails"><failure/></testcase></testsuite>' \
               > ../evidence/artifacts/reports/injected-flaky.xml
           fi
+          if [[ "$INJECTION" == broken_test ]]; then
+            echo '<testsuite tests="1" failures="1"><testcase classname="fgd.InjectedBrokenTest" name="alwaysFails"><failure/></testcase></testsuite>' \
+              > ../evidence/artifacts/reports/injected-broken.xml
+          fi
           # cp -p keeps the build timestamp, so a stale output stays visibly stale.
           if [ -f "$ARTIFACT_PATH" ]; then
             cp -p "$ARTIFACT_PATH" ../evidence/artifacts/
@@ -88,7 +96,7 @@ jobs:
           fi
 
       - name: Apply planned fault
-        if: always() && !contains(fromJSON('["none","transient_error","flaky_test"]'), inputs.injection)
+        if: always() && !contains(fromJSON('["none","transient_error","flaky_test","broken_test"]'), inputs.injection)
         run: python3 harness/experiment/inject.py evidence "$INJECTION" --artifact "$(basename "$ARTIFACT_PATH")"
 
       - name: Package evidence
