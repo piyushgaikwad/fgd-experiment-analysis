@@ -1,0 +1,13 @@
+[
+  {
+    "name": "example-java",
+    "repository": "OWNER/REPO",
+    "commit": "REPLACE_WITH_FULL_40_CHARACTER_SHA",
+    "language": "java",
+    "javaVersion": "21",
+    "buildCommand": "mvn -B -DskipTests package",
+    "testCommand": "mvn -B test",
+    "reportGlob": "**/target/surefire-reports/*.xml",
+    "artifactPath": "target/REPLACE.jar"
+  }
+]

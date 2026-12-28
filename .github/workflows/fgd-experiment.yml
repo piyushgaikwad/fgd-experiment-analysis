@@ -1,0 +1,82 @@
+# Runs one CI attempt for one project and uploads the evidence FGD verifies.
+name: fgd-experiment
+run-name: ${{ inputs.request_id }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      request_id: {required: true, type: string}
+      project: {description: "projects.json entry as JSON", required: true, type: string}
+      injection: {required: true, type: string}
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      COMMIT: ${{ fromJSON(inputs.project).commit }}
+      BUILD_COMMAND: ${{ fromJSON(inputs.project).buildCommand }}
+      TEST_COMMAND: ${{ fromJSON(inputs.project).testCommand }}
+      REPORT_GLOB: ${{ fromJSON(inputs.project).reportGlob }}
+      ARTIFACT_PATH: ${{ fromJSON(inputs.project).artifactPath }}
+      INJECTION: ${{ inputs.injection }}
+      REQUEST_ID: ${{ inputs.request_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: harness, persist-credentials: false}
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ fromJSON(inputs.project).repository }}
+          ref: ${{ fromJSON(inputs.project).commit }}
+          path: project
+          persist-credentials: false
+      # Toolchains for Python, Node and Go must be preinstalled on the runner image.
+      - uses: actions/setup-java@v4
+        if: ${{ fromJSON(inputs.project).language == 'java' }}
+        with: {distribution: temurin, java-version: "${{ fromJSON(inputs.project).javaVersion }}"}
+
+      - name: Start evidence
+        run: |
+          rm -rf evidence && mkdir -p evidence/artifacts/reports evidence/logs evidence/cache
+          date -u +%Y-%m-%dT%H:%M:%SZ > evidence/run-start.txt
+          # No build-output cache is used. A pipeline that restores build outputs must set
+          # hit=true here, and outputValid=true only after checking them against this commit.
+          echo '{"hit":false}' > evidence/cache/metadata.json
+
+      - name: Build and test
+        working-directory: project
+        shell: bash
+        run: |
+          set -o pipefail
+          { bash -eo pipefail -c "$BUILD_COMMAND" && bash -eo pipefail -c "$TEST_COMMAND"; } 2>&1 \
+            | tee ../evidence/logs/ci.log
+
+      - name: Collect evidence
+        if: always()
+        working-directory: project
+        shell: bash
+        run: |
+          shopt -s globstar nullglob
+          i=0
+          for report in $REPORT_GLOB; do i=$((i+1)); cp -p "$report" "../evidence/artifacts/reports/$i.xml"; done
+          # cp -p keeps the build timestamp, so a stale output stays visibly stale.
+          if [ -f "$ARTIFACT_PATH" ]; then
+            cp -p "$ARTIFACT_PATH" ../evidence/artifacts/
+            printf '{"commit":"%s","buildId":"%s"}\n' "$(git rev-parse HEAD)" "$REQUEST_ID" \
+              > ../evidence/artifacts/provenance.json
+          fi
+
+      - name: Apply planned fault
+        if: always() && inputs.injection != 'none'
+        run: python3 harness/experiment/inject.py evidence "$INJECTION" --artifact "$(basename "$ARTIFACT_PATH")"
+
+      - name: Package evidence
+        if: always()
+        run: tar -czf evidence.tar.gz -C evidence .
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: evidence, path: evidence.tar.gz, retention-days: 90}

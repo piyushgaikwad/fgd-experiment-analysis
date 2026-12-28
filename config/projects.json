@@ -1,0 +1,13 @@
+[
+  {
+    "name": "commons-csv",
+    "repository": "apache/commons-csv",
+    "commit": "9b5eaf2acd645cd24d5a7cfa509cc3b87b76832b",
+    "language": "java",
+    "javaVersion": "21",
+    "buildCommand": "mvn -B -ntp clean package -DskipTests",
+    "testCommand": "mvn -B -ntp test",
+    "reportGlob": "target/surefire-reports/TEST-*.xml",
+    "artifactPath": "target/commons-csv-1.15.0-SNAPSHOT.jar"
+  }
+]
