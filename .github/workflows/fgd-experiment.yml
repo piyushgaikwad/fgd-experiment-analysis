@@ -32,11 +32,15 @@ jobs:
           repository: ${{ fromJSON(inputs.project).repository }}
           ref: ${{ fromJSON(inputs.project).commit }}
           path: project
+          fetch-depth: 0 # tags are needed by projects that derive their version from git
           persist-credentials: false
       # Toolchains for Python, Node and Go must be preinstalled on the runner image.
       - uses: actions/setup-java@v4
         if: ${{ fromJSON(inputs.project).language == 'java' }}
         with: {distribution: temurin, java-version: "${{ fromJSON(inputs.project).javaVersion }}"}
+      - uses: actions/setup-node@v4
+        if: ${{ fromJSON(inputs.project).language == 'javascript' }}
+        with: {node-version: 'lts/*'}
 
       - name: Start evidence
         run: |
