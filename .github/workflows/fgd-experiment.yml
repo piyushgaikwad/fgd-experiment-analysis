@@ -82,6 +82,9 @@ jobs:
             cp -p "$ARTIFACT_PATH" ../evidence/artifacts/
             printf '{"commit":"%s","buildId":"%s"}\n' "$(git rev-parse HEAD)" "$REQUEST_ID" \
               > ../evidence/artifacts/provenance.json
+            # Recorded before any planned fault; FGD compares the artifact with it.
+            name="$(basename "$ARTIFACT_PATH")"
+            (cd ../evidence/artifacts && sha256sum "$name" > "$name.sha256")
           fi
 
       - name: Apply planned fault
