@@ -1,0 +1,62 @@
+{
+  "commons-csv": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "commons-cli": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "commons-codec": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "commons-lang": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "jsoup": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "click": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "itsdangerous": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "markupsafe": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "more-itertools": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "attrs": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "commander": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "winston": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "node-cron": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "yargs-parser": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "express": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "gron": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "age": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "yq": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "fzf": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ],
+  "task": [
+    "fgd.InjectedFlakyTest#sometimesFails"
+  ]
+}

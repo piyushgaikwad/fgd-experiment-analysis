@@ -143,13 +143,13 @@
     "artifactPath": "out/pkg.tgz"
   },
   {
-    "name": "dayjs",
-    "repository": "iamkun/dayjs",
-    "commit": "5dbb6d880be9b4e86d34e5d8272776db3374f70b",
+    "name": "yargs-parser",
+    "repository": "yargs/yargs-parser",
+    "commit": "cd9807bd36343ae565fed0a463b4679a4183fd8d",
     "language": "javascript",
     "javaVersion": "21",
-    "buildCommand": "npm ci && npx cross-env BABEL_ENV=build node build && mkdir -p out && npm pack --pack-destination out && mv out/*.tgz out/pkg.tgz",
-    "testCommand": "npm install --no-save jest-junit && JEST_JUNIT_OUTPUT_DIR=. JEST_JUNIT_OUTPUT_NAME=report.xml npx jest --ci --testResultsProcessor=jest-junit",
+    "buildCommand": "npm ci && mkdir -p out && npm pack --pack-destination out && mv out/*.tgz out/pkg.tgz",
+    "testCommand": "npm run pretest && npx mocha --reporter xunit --reporter-option output=report.xml 'test/*.mjs'",
     "reportGlob": "report.xml",
     "artifactPath": "out/pkg.tgz"
   },

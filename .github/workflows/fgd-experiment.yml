@@ -97,7 +97,7 @@ jobs:
 
       - name: Apply planned fault
         if: always() && !contains(fromJSON('["none","transient_error","flaky_test","broken_test"]'), inputs.injection)
-        run: python3 harness/experiment/inject.py evidence "$INJECTION" --artifact "$(basename "$ARTIFACT_PATH")"
+        run: python3 harness/experiment_code/inject.py evidence "$INJECTION" --artifact "$(basename "$ARTIFACT_PATH")"
 
       - name: Package evidence
         if: always()

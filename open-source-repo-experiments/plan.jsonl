@@ -1,0 +1,207 @@
+{"runId":"pilot-001-commons-csv","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"commons-csv"}
+{"runId":"pilot-002-commons-cli","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"commons-cli"}
+{"runId":"pilot-003-commons-codec","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"commons-codec"}
+{"runId":"pilot-004-commons-lang","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"commons-lang"}
+{"runId":"pilot-005-jsoup","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"jsoup"}
+{"runId":"pilot-006-click","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"click"}
+{"runId":"pilot-007-itsdangerous","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"itsdangerous"}
+{"runId":"pilot-008-markupsafe","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"markupsafe"}
+{"runId":"pilot-009-more-itertools","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"more-itertools"}
+{"runId":"pilot-010-attrs","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"attrs"}
+{"runId":"pilot-011-commander","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"commander"}
+{"runId":"pilot-012-winston","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"winston"}
+{"runId":"pilot-013-node-cron","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"node-cron"}
+{"runId":"pilot-014-dayjs","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"dayjs"}
+{"runId":"pilot-015-express","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"express"}
+{"runId":"pilot-016-gron","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"gron"}
+{"runId":"pilot-017-age","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"age"}
+{"runId":"pilot-018-yq","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"yq"}
+{"runId":"pilot-019-fzf","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"fzf"}
+{"runId":"pilot-020-task","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"task"}
+{"runId":"pilot-021-attrs","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"attrs"}
+{"runId":"pilot-022-dayjs","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"dayjs"}
+{"runId":"pilot-023-attrs","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"attrs"}
+{"runId":"pilot-024-dayjs","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"dayjs"}
+{"runId":"pilot-025-dayjs","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"dayjs"}
+{"runId":"pilot-026-yargs-parser","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"yargs-parser"}
+{"runId":"pilot-027-commons-csv","strategy":"NO_RETRY","repetition":1,"injection":"missing_test_evidence","project":"commons-csv"}
+{"runId":"pilot-028-commons-csv","strategy":"NO_RETRY","repetition":1,"injection":"log_exit_inconsistency","project":"commons-csv"}
+{"runId":"pilot-029-commons-csv","strategy":"NO_RETRY","repetition":1,"injection":"artifact_integrity","project":"commons-csv"}
+{"runId":"pilot-030-commons-csv","strategy":"NO_RETRY","repetition":1,"injection":"cache_induced","project":"commons-csv"}
+{"runId":"pilot-031-commons-csv","strategy":"NO_RETRY","repetition":1,"injection":"provenance_mismatch","project":"commons-csv"}
+{"runId":"pilot-032-commons-csv","strategy":"NO_RETRY","repetition":1,"injection":"transient_error","project":"commons-csv"}
+{"runId":"pilot-033-commons-csv","strategy":"NAIVE","repetition":1,"injection":"transient_error","project":"commons-csv"}
+{"runId":"pilot-034-commons-csv","strategy":"POLICY","repetition":1,"injection":"transient_error","project":"commons-csv"}
+{"runId":"pilot-035-commons-csv","strategy":"NO_RETRY","repetition":1,"injection":"flaky_test","project":"commons-csv"}
+{"runId":"pilot-036-commons-csv","strategy":"NAIVE","repetition":1,"injection":"flaky_test","project":"commons-csv"}
+{"runId":"pilot-037-commons-csv","strategy":"POLICY","repetition":1,"injection":"flaky_test","project":"commons-csv"}
+{"runId":"pilot-038-gron","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"gron"}
+{"runId":"pilot-039-age","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"age"}
+{"runId":"pilot-040-yq","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"yq"}
+{"runId":"pilot-041-fzf","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"fzf"}
+{"runId":"pilot-042-task","strategy":"NO_RETRY","repetition":1,"injection":"none","project":"task"}
+{"runId": "s60-attrs-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "missing_test_evidence", "project": "attrs"}
+{"runId": "s60-commander-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "none", "project": "commander"}
+{"runId": "s60-attrs-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "missing_test_evidence", "project": "attrs"}
+{"runId": "s60-commander-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "none", "project": "commander"}
+{"runId": "s60-task-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "log_exit_inconsistency", "project": "task"}
+{"runId": "s60-markupsafe-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "provenance_mismatch", "project": "markupsafe"}
+{"runId": "s60-jsoup-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "artifact_integrity", "project": "jsoup"}
+{"runId": "s60-yq-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "flaky_test", "project": "yq"}
+{"runId": "s60-yq-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "flaky_test", "project": "yq"}
+{"runId": "s60-markupsafe-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "provenance_mismatch", "project": "markupsafe"}
+{"runId": "s60-yargs-parser-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "none", "project": "yargs-parser"}
+{"runId": "s60-winston-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "transient_error", "project": "winston"}
+{"runId": "s60-commons-cli-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "broken_test", "project": "commons-cli"}
+{"runId": "s60-fzf-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "none", "project": "fzf"}
+{"runId": "s60-jsoup-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "artifact_integrity", "project": "jsoup"}
+{"runId": "s60-gron-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "none", "project": "gron"}
+{"runId": "s60-click-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "none", "project": "click"}
+{"runId": "s60-express-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "none", "project": "express"}
+{"runId": "s60-itsdangerous-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "flaky_test", "project": "itsdangerous"}
+{"runId": "s60-itsdangerous-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "flaky_test", "project": "itsdangerous"}
+{"runId": "s60-express-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "none", "project": "express"}
+{"runId": "s60-age-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "transient_error", "project": "age"}
+{"runId": "s60-markupsafe-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "provenance_mismatch", "project": "markupsafe"}
+{"runId": "s60-commons-cli-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "broken_test", "project": "commons-cli"}
+{"runId": "s60-attrs-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "missing_test_evidence", "project": "attrs"}
+{"runId": "s60-task-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "log_exit_inconsistency", "project": "task"}
+{"runId": "s60-age-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "transient_error", "project": "age"}
+{"runId": "s60-click-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "none", "project": "click"}
+{"runId": "s60-commons-codec-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "none", "project": "commons-codec"}
+{"runId": "s60-more-itertools-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "cache_induced", "project": "more-itertools"}
+{"runId": "s60-winston-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "transient_error", "project": "winston"}
+{"runId": "s60-jsoup-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "artifact_integrity", "project": "jsoup"}
+{"runId": "s60-commons-csv-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "broken_test", "project": "commons-csv"}
+{"runId": "s60-task-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "log_exit_inconsistency", "project": "task"}
+{"runId": "s60-gron-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "none", "project": "gron"}
+{"runId": "s60-commons-codec-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "none", "project": "commons-codec"}
+{"runId": "s60-node-cron-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "none", "project": "node-cron"}
+{"runId": "s60-commons-cli-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "broken_test", "project": "commons-cli"}
+{"runId": "s60-node-cron-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "none", "project": "node-cron"}
+{"runId": "s60-winston-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "transient_error", "project": "winston"}
+{"runId": "s60-node-cron-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "none", "project": "node-cron"}
+{"runId": "s60-commander-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "none", "project": "commander"}
+{"runId": "s60-fzf-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "none", "project": "fzf"}
+{"runId": "s60-yq-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "flaky_test", "project": "yq"}
+{"runId": "s60-yargs-parser-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "none", "project": "yargs-parser"}
+{"runId": "s60-itsdangerous-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "flaky_test", "project": "itsdangerous"}
+{"runId": "s60-commons-codec-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "none", "project": "commons-codec"}
+{"runId": "s60-commons-lang-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "none", "project": "commons-lang"}
+{"runId": "s60-gron-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "none", "project": "gron"}
+{"runId": "s60-more-itertools-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "cache_induced", "project": "more-itertools"}
+{"runId": "s60-commons-csv-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "broken_test", "project": "commons-csv"}
+{"runId": "s60-age-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "transient_error", "project": "age"}
+{"runId": "s60-yargs-parser-r1-naive", "strategy": "NAIVE", "repetition": 1, "injection": "none", "project": "yargs-parser"}
+{"runId": "s60-click-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "none", "project": "click"}
+{"runId": "s60-commons-csv-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "broken_test", "project": "commons-csv"}
+{"runId": "s60-more-itertools-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "cache_induced", "project": "more-itertools"}
+{"runId": "s60-commons-lang-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "none", "project": "commons-lang"}
+{"runId": "s60-commons-lang-r1-policy", "strategy": "POLICY", "repetition": 1, "injection": "none", "project": "commons-lang"}
+{"runId": "s60-fzf-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "none", "project": "fzf"}
+{"runId": "s60-express-r1-no_retry", "strategy": "NO_RETRY", "repetition": 1, "injection": "none", "project": "express"}
+{"runId": "s60-commander-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "commander"}
+{"runId": "s60-commons-cli-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "commons-cli"}
+{"runId": "s60-attrs-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "attrs"}
+{"runId": "s60-task-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "task"}
+{"runId": "s60-age-r3-policy", "strategy": "POLICY", "repetition": 3, "injection": "none", "project": "age"}
+{"runId": "s60-commons-cli-r3-no_retry", "strategy": "NO_RETRY", "repetition": 3, "injection": "none", "project": "commons-cli"}
+{"runId": "s60-node-cron-r3-no_retry", "strategy": "NO_RETRY", "repetition": 3, "injection": "none", "project": "node-cron"}
+{"runId": "s60-task-r3-no_retry", "strategy": "NO_RETRY", "repetition": 3, "injection": "none", "project": "task"}
+{"runId": "s60-itsdangerous-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "itsdangerous"}
+{"runId": "s60-age-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "age"}
+{"runId": "s60-commons-cli-r3-policy", "strategy": "POLICY", "repetition": 3, "injection": "none", "project": "commons-cli"}
+{"runId": "s60-yq-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "yq"}
+{"runId": "s60-yq-r3-no_retry", "strategy": "NO_RETRY", "repetition": 3, "injection": "none", "project": "yq"}
+{"runId": "s60-express-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "express"}
+{"runId": "s60-click-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "click"}
+{"runId": "s60-yq-r3-policy", "strategy": "POLICY", "repetition": 3, "injection": "none", "project": "yq"}
+{"runId": "s60-attrs-r3-naive", "strategy": "NAIVE", "repetition": 3, "injection": "none", "project": "attrs"}
+{"runId": "s60-markupsafe-r3-no_retry", "strategy": "NO_RETRY", "repetition": 3, "injection": "none", "project": "markupsafe"}
+{"runId": "s60-commons-csv-r3-policy", "strategy": "POLICY", "repetition": 3, "injection": "none", "project": "commons-csv"}
+{"runId": "s60-age-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "age"}
+{"runId": "s60-node-cron-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "node-cron"}
+{"runId": "s60-task-r3-naive", "strategy": "NAIVE", "repetition": 3, "injection": "none", "project": "task"}
+{"runId": "s60-commons-csv-r3-naive", "strategy": "NAIVE", "repetition": 3, "injection": "none", "project": "commons-csv"}
+{"runId": "s60-commons-codec-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "commons-codec"}
+{"runId": "s60-more-itertools-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "more-itertools"}
+{"runId": "s60-commander-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "commander"}
+{"runId": "s60-yargs-parser-r3-policy", "strategy": "POLICY", "repetition": 3, "injection": "none", "project": "yargs-parser"}
+{"runId": "s60-more-itertools-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "more-itertools"}
+{"runId": "s60-markupsafe-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "markupsafe"}
+{"runId": "s60-commander-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "commander"}
+{"runId": "s60-winston-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "winston"}
+{"runId": "s60-more-itertools-r3-policy", "strategy": "POLICY", "repetition": 3, "injection": "none", "project": "more-itertools"}
+{"runId": "s60-attrs-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "attrs"}
+{"runId": "s60-age-r3-naive", "strategy": "NAIVE", "repetition": 3, "injection": "none", "project": "age"}
+{"runId": "s60-yargs-parser-r3-naive", "strategy": "NAIVE", "repetition": 3, "injection": "none", "project": "yargs-parser"}
+{"runId": "s60-age-r3-no_retry", "strategy": "NO_RETRY", "repetition": 3, "injection": "none", "project": "age"}
+{"runId": "s60-winston-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "winston"}
+{"runId": "s60-commons-cli-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "commons-cli"}
+{"runId": "s60-commons-codec-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "commons-codec"}
+{"runId": "s60-click-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "click"}
+{"runId": "s60-fzf-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "fzf"}
+{"runId": "s60-attrs-r3-policy", "strategy": "POLICY", "repetition": 3, "injection": "none", "project": "attrs"}
+{"runId": "s60-yargs-parser-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "yargs-parser"}
+{"runId": "s60-more-itertools-r3-naive", "strategy": "NAIVE", "repetition": 3, "injection": "none", "project": "more-itertools"}
+{"runId": "s60-express-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "express"}
+{"runId": "s60-more-itertools-r3-no_retry", "strategy": "NO_RETRY", "repetition": 3, "injection": "none", "project": "more-itertools"}
+{"runId": "s60-yq-r3-naive", "strategy": "NAIVE", "repetition": 3, "injection": "none", "project": "yq"}
+{"runId": "s60-winston-r3-policy", "strategy": "POLICY", "repetition": 3, "injection": "none", "project": "winston"}
+{"runId": "s60-commons-lang-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "commons-lang"}
+{"runId": "s60-yargs-parser-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "yargs-parser"}
+{"runId": "s60-yq-r4-policy", "strategy": "POLICY", "repetition": 4, "injection": "none", "project": "yq"}
+{"runId": "s60-node-cron-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "node-cron"}
+{"runId": "s60-winston-r3-no_retry", "strategy": "NO_RETRY", "repetition": 3, "injection": "none", "project": "winston"}
+{"runId": "s60-itsdangerous-r3-policy", "strategy": "POLICY", "repetition": 3, "injection": "none", "project": "itsdangerous"}
+{"runId": "s60-jsoup-r3-policy", "strategy": "POLICY", "repetition": 3, "injection": "none", "project": "jsoup"}
+{"runId": "s60-gron-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "gron"}
+{"runId": "s60-winston-r3-naive", "strategy": "NAIVE", "repetition": 3, "injection": "none", "project": "winston"}
+{"runId": "s60-yq-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "yq"}
+{"runId": "s60-commons-lang-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "commons-lang"}
+{"runId": "s60-yq-r4-no_retry", "strategy": "NO_RETRY", "repetition": 4, "injection": "none", "project": "yq"}
+{"runId": "s60-node-cron-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "node-cron"}
+{"runId": "s60-itsdangerous-r3-naive", "strategy": "NAIVE", "repetition": 3, "injection": "none", "project": "itsdangerous"}
+{"runId": "s60-age-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "age"}
+{"runId": "s60-task-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "task"}
+{"runId": "s60-gron-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "gron"}
+{"runId": "s60-markupsafe-r3-policy", "strategy": "POLICY", "repetition": 3, "injection": "none", "project": "markupsafe"}
+{"runId": "s60-markupsafe-r3-naive", "strategy": "NAIVE", "repetition": 3, "injection": "none", "project": "markupsafe"}
+{"runId": "s60-yq-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "yq"}
+{"runId": "s60-jsoup-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "jsoup"}
+{"runId": "s60-commons-csv-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "commons-csv"}
+{"runId": "s60-commons-csv-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "commons-csv"}
+{"runId": "s60-commons-codec-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "commons-codec"}
+{"runId": "s60-more-itertools-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "more-itertools"}
+{"runId": "s60-commons-cli-r3-naive", "strategy": "NAIVE", "repetition": 3, "injection": "none", "project": "commons-cli"}
+{"runId": "s60-markupsafe-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "markupsafe"}
+{"runId": "s60-markupsafe-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "markupsafe"}
+{"runId": "s60-click-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "click"}
+{"runId": "s60-jsoup-r3-naive", "strategy": "NAIVE", "repetition": 3, "injection": "none", "project": "jsoup"}
+{"runId": "s60-express-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "express"}
+{"runId": "s60-more-itertools-r4-no_retry", "strategy": "NO_RETRY", "repetition": 4, "injection": "none", "project": "more-itertools"}
+{"runId": "s60-task-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "task"}
+{"runId": "s60-itsdangerous-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "itsdangerous"}
+{"runId": "s60-jsoup-r2-policy", "strategy": "POLICY", "repetition": 2, "injection": "none", "project": "jsoup"}
+{"runId": "s60-commons-lang-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "commons-lang"}
+{"runId": "s60-yq-r4-naive", "strategy": "NAIVE", "repetition": 4, "injection": "none", "project": "yq"}
+{"runId": "s60-winston-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "winston"}
+{"runId": "s60-jsoup-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "jsoup"}
+{"runId": "s60-commons-csv-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "commons-csv"}
+{"runId": "s60-yargs-parser-r3-no_retry", "strategy": "NO_RETRY", "repetition": 3, "injection": "none", "project": "yargs-parser"}
+{"runId": "s60-node-cron-r3-naive", "strategy": "NAIVE", "repetition": 3, "injection": "none", "project": "node-cron"}
+{"runId": "s60-jsoup-r3-no_retry", "strategy": "NO_RETRY", "repetition": 3, "injection": "none", "project": "jsoup"}
+{"runId": "s60-itsdangerous-r3-no_retry", "strategy": "NO_RETRY", "repetition": 3, "injection": "none", "project": "itsdangerous"}
+{"runId": "s60-fzf-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "fzf"}
+{"runId": "s60-commons-cli-r2-no_retry", "strategy": "NO_RETRY", "repetition": 2, "injection": "none", "project": "commons-cli"}
+{"runId": "s60-gron-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "gron"}
+{"runId": "s60-itsdangerous-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "itsdangerous"}
+{"runId": "s60-attrs-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "attrs"}
+{"runId": "s60-fzf-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "fzf"}
+{"runId": "s60-yargs-parser-r2-naive", "strategy": "NAIVE", "repetition": 2, "injection": "none", "project": "yargs-parser"}
+{"runId": "s60-commons-csv-r3-no_retry", "strategy": "NO_RETRY", "repetition": 3, "injection": "none", "project": "commons-csv"}
+{"runId": "s60-task-r3-policy", "strategy": "POLICY", "repetition": 3, "injection": "none", "project": "task"}
+{"runId": "s60-attrs-r3-no_retry", "strategy": "NO_RETRY", "repetition": 3, "injection": "none", "project": "attrs"}
+{"runId": "s60-node-cron-r3-policy", "strategy": "POLICY", "repetition": 3, "injection": "none", "project": "node-cron"}
+{"runId": "s60-more-itertools-r4-naive", "strategy": "NAIVE", "repetition": 4, "injection": "none", "project": "more-itertools"}
+{"runId": "s60-more-itertools-r4-policy", "strategy": "POLICY", "repetition": 4, "injection": "none", "project": "more-itertools"}
